@@ -59,6 +59,7 @@ driver.findElement(By.xpath("(//input[@type='checkbox'])[2]")).click();
 //driver.findElement(By.xpath("//button[contains(@class,'submit')]")).click();
 driver.findElement(By.cssSelector("button.submit.signInBtn")).click();
 
+driver.close();
 
  
 
